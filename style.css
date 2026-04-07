@@ -1,0 +1,119 @@
+/* GENERAL PAGE STYLING */
+body {
+  background-color: #f4f6f8;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+/* HEADER */
+header {
+  background: linear-gradient(to right, #e9f2ff, #ffffff);
+}
+
+header h1 {
+  color: #003366;
+  font-weight: 700;
+}
+
+header p {
+  color: #555;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+/* SECTION SPACING */
+section {
+  margin-bottom: 40px;
+}
+
+/* CARD IMPROVEMENTS */
+.card {
+  border: none;
+  border-radius: 12px;
+}
+
+.card-body {
+  padding: 1.5rem;
+}
+
+/* BUTTONS */
+.btn-primary {
+  background-color: #0066cc;
+  border: none;
+  font-weight: 500;
+}
+
+.btn-primary:hover {
+  background-color: #004999;
+}
+
+.btn-success {
+  font-weight: 500;
+  padding: 10px 20px;
+}
+
+/* FORM IMPROVEMENTS */
+.form-control,
+.form-select {
+  border-radius: 8px;
+  padding: 10px;
+}
+
+.form-control:focus,
+.form-select:focus {
+  border-color: #0066cc;
+  box-shadow: 0 0 0 0.2rem rgba(0, 102, 204, 0.2);
+}
+
+/* IMAGE STYLING */
+img {
+  border-radius: 10px;
+  max-width: 100%;
+}
+
+/* RESOURCE SECTION */
+#resources {
+  text-align: center;
+}
+
+#resources h2 {
+  font-weight: 600;
+}
+
+/* FOOTER */
+footer {
+  font-size: 14px;
+  letter-spacing: 0.5px;
+}
+
+/* NAVBAR */
+.navbar-brand {
+  letter-spacing: 1px;
+}
+
+.nav-link {
+  transition: color 0.2s ease;
+}
+
+.nav-link:hover {
+  color: #0d6efd !important;
+}
+
+/* MOBILE OPTIMIZATION */
+@media (max-width: 576px) {
+
+  header h1 {
+    font-size: 1.8rem;
+  }
+
+  header p {
+    font-size: 0.95rem;
+  }
+
+  .card-body {
+    padding: 1.2rem;
+  }
+
+  section {
+    margin-bottom: 25px;
+  }
+}

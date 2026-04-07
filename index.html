@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Addi's Workout Tracker">
+  <meta name="author" content="Addi Allway">
+  <title>Addi's Workout Tracker</title>
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <link href="style.css" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="#">💪 Tracker</a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse text-center" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item">
+          <a class="nav-link" href="#log-workout">Log Workout</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#resources">Resources</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- HEADER -->
+<header class="bg-light py-4 py-md-5 text-center">
+  <div class="container">
+    <h1 class="display-5 fw-bold">Workout Tracker</h1>
+    <p class="lead">Track your progress. Stay consistent. Get stronger.</p>
+  </div>
+</header>
+
+<main>
+
+<!-- WORKOUT SECTION -->
+<section id="log-workout" class="py-4 py-md-5">
+  <div class="container">
+
+    <div class="row align-items-center">
+
+      <!-- FORM FIRST ON MOBILE -->
+      <div class="col-12 col-md-6 order-1 order-md-2 mb-4">
+
+        <div class="card shadow-sm">
+          <div class="card-body">
+
+            <h2 class="h4 text-center mb-3">Log a Workout</h2>
+
+            <form>
+
+              <div class="mb-3">
+                <label for="date" class="form-label">Date</label>
+                <input type="date" class="form-control" id="date" required>
+              </div>
+
+              <div class="mb-3">
+                <label for="type" class="form-label">Workout Type</label>
+                <select class="form-select" id="type" required>
+                  <option value="">Choose...</option>
+                  <option>Cardio</option>
+                  <option>Strength</option>
+                  <option>Flexibility</option>
+                  <option>Sports</option>
+                </select>
+              </div>
+
+              <div class="mb-3">
+                <label for="duration" class="form-label">Duration (minutes)</label>
+                <input type="number" class="form-control" id="duration" placeholder="30" required>
+              </div>
+
+              <div class="mb-3">
+                <label for="notes" class="form-label">Notes</label>
+                <textarea class="form-control" id="notes" rows="3" placeholder="How did it go?"></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary w-100">
+                Save Workout
+              </button>
+
+            </form>
+
+          </div>
+        </div>
+
+      </div>
+
+      <!-- IMAGE SECOND ON MOBILE -->
+      <div class="col-12 col-md-6 order-2 order-md-1 text-center">
+
+        <img src="workout.jpeg" class="img-fluid rounded shadow-sm mb-3" style="max-height: 350px;" alt="Workout">
+
+        <p class="text-muted small px-3">
+          Tracking workouts helps build consistency, improve performance, and stay motivated over time.
+        </p>
+
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- RESOURCES -->
+<section id="resources" class="py-4 py-md-5 bg-light">
+  <div class="container text-center">
+
+    <h2 class="mb-3">Resources</h2>
+    <p class="mb-4">Helpful info to stay active and healthy.</p>
+
+    <a href="https://www.cdc.gov/physicalactivity/basics/index.htm"
+       class="btn btn-success btn-lg">
+       View Guidelines
+    </a>
+
+  </div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="bg-dark text-white text-center py-3">
+  <div class="container">
+    <small>Workout Tracker | Web Design | 2026</small>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
